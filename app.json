@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "3M Poster FB",
+    "slug": "3m-poster-fb",
+    "version": "1.0.0",
+    "runtimeVersion": "1.0.0",
+    "scheme": "myapp",
+    "android": {
+      "package": "com.poster.fb",
+      "permissions": [
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "CAMERA"
+      ]
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "77ccc36a-5efe-4be6-b34e-26febc174a9f"
+      }
+    },
+    "owner": "m7md2017"
+  }
+}
